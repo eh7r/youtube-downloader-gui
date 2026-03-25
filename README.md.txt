@@ -10,7 +10,7 @@ This application was developed using Python and converted into a GUI-based tool.
 
 Note: Downloaded videos will be saved in the same dist folder.
 
-Developed by: Yazid Al-Harithi
+Developed by: Yazeed Al-Harthi
 
 ------------------------------------------------------------------------------------------------------------------
 
