@@ -1,4 +1,4 @@
-
+![screenshot](yt-downloader.png)
 
 yt-dlp is a tool for downloading YouTube videos in the highest available quality with a simple graphical interface.  
 This application was developed using Python and converted into a GUI-based tool.
